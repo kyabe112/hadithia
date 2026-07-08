@@ -1,0 +1,184 @@
+[
+  {
+    "lang": "fr",
+    "code": "fra",
+    "book": "bukhari",
+    "file": "data\\hadith_api\\fr\\bukhari.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/fra-bukhari.min.json"
+  },
+  {
+    "lang": "fr",
+    "code": "fra",
+    "book": "muslim",
+    "file": "data\\hadith_api\\fr\\muslim.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/fra-muslim.min.json"
+  },
+  {
+    "lang": "fr",
+    "code": "fra",
+    "book": "abudawud",
+    "file": "data\\hadith_api\\fr\\abudawud.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/fra-abudawud.min.json"
+  },
+  {
+    "lang": "fr",
+    "code": "fra",
+    "book": "nasai",
+    "file": "data\\hadith_api\\fr\\nasai.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/fra-nasai.min.json"
+  },
+  {
+    "lang": "fr",
+    "code": "fra",
+    "book": "ibnmajah",
+    "file": "data\\hadith_api\\fr\\ibnmajah.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/fra-ibnmajah.min.json"
+  },
+  {
+    "lang": "fr",
+    "code": "fra",
+    "book": "malik",
+    "file": "data\\hadith_api\\fr\\malik.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/fra-malik.min.json"
+  },
+  {
+    "lang": "fr",
+    "code": "fra",
+    "book": "nawawi",
+    "file": "data\\hadith_api\\fr\\nawawi.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/fra-nawawi.min.json"
+  },
+  {
+    "lang": "fr",
+    "code": "fra",
+    "book": "qudsi",
+    "file": "data\\hadith_api\\fr\\qudsi.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/fra-qudsi.min.json"
+  },
+  {
+    "lang": "ar",
+    "code": "ara",
+    "book": "bukhari",
+    "file": "data\\hadith_api\\ar\\bukhari.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-bukhari.min.json"
+  },
+  {
+    "lang": "ar",
+    "code": "ara",
+    "book": "muslim",
+    "file": "data\\hadith_api\\ar\\muslim.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-muslim.min.json"
+  },
+  {
+    "lang": "ar",
+    "code": "ara",
+    "book": "abudawud",
+    "file": "data\\hadith_api\\ar\\abudawud.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-abudawud.min.json"
+  },
+  {
+    "lang": "ar",
+    "code": "ara",
+    "book": "tirmidhi",
+    "file": "data\\hadith_api\\ar\\tirmidhi.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-tirmidhi.min.json"
+  },
+  {
+    "lang": "ar",
+    "code": "ara",
+    "book": "nasai",
+    "file": "data\\hadith_api\\ar\\nasai.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-nasai.min.json"
+  },
+  {
+    "lang": "ar",
+    "code": "ara",
+    "book": "ibnmajah",
+    "file": "data\\hadith_api\\ar\\ibnmajah.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-ibnmajah.min.json"
+  },
+  {
+    "lang": "ar",
+    "code": "ara",
+    "book": "malik",
+    "file": "data\\hadith_api\\ar\\malik.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-malik.min.json"
+  },
+  {
+    "lang": "ar",
+    "code": "ara",
+    "book": "nawawi",
+    "file": "data\\hadith_api\\ar\\nawawi.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-nawawi.min.json"
+  },
+  {
+    "lang": "ar",
+    "code": "ara",
+    "book": "qudsi",
+    "file": "data\\hadith_api\\ar\\qudsi.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-qudsi.min.json"
+  },
+  {
+    "lang": "en",
+    "code": "eng",
+    "book": "bukhari",
+    "file": "data\\hadith_api\\en\\bukhari.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/eng-bukhari.min.json"
+  },
+  {
+    "lang": "en",
+    "code": "eng",
+    "book": "muslim",
+    "file": "data\\hadith_api\\en\\muslim.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/eng-muslim.min.json"
+  },
+  {
+    "lang": "en",
+    "code": "eng",
+    "book": "abudawud",
+    "file": "data\\hadith_api\\en\\abudawud.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/eng-abudawud.min.json"
+  },
+  {
+    "lang": "en",
+    "code": "eng",
+    "book": "tirmidhi",
+    "file": "data\\hadith_api\\en\\tirmidhi.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/eng-tirmidhi.min.json"
+  },
+  {
+    "lang": "en",
+    "code": "eng",
+    "book": "nasai",
+    "file": "data\\hadith_api\\en\\nasai.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/eng-nasai.min.json"
+  },
+  {
+    "lang": "en",
+    "code": "eng",
+    "book": "ibnmajah",
+    "file": "data\\hadith_api\\en\\ibnmajah.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/eng-ibnmajah.min.json"
+  },
+  {
+    "lang": "en",
+    "code": "eng",
+    "book": "malik",
+    "file": "data\\hadith_api\\en\\malik.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/eng-malik.min.json"
+  },
+  {
+    "lang": "en",
+    "code": "eng",
+    "book": "nawawi",
+    "file": "data\\hadith_api\\en\\nawawi.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/eng-nawawi.min.json"
+  },
+  {
+    "lang": "en",
+    "code": "eng",
+    "book": "qudsi",
+    "file": "data\\hadith_api\\en\\qudsi.json",
+    "source": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/eng-qudsi.min.json"
+  }
+]
